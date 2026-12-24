@@ -7,10 +7,10 @@ import { Cart } from "./Components/Cart/Cart"
 import { ProductDetail } from "./Components/ProductCard/ProductDetail"
 import { useState, useEffect } from "react"
 
-import Login from "./pages/Auth/Login";
-import Register from "./pages/Auth/Register";
-import Checkout from "./pages/Checkout/Checkout";
-import ThankYou from "./pages/Checkout/ThankYou";
+import Login from "./Pages/Auth/Login";
+import Register from "./Pages/Auth/Register";
+import Checkout from "./Pages/Checkout/Checkout";
+import ThankYou from "./Pages/Checkout/ThankYou";
 function App() {
   const [search, setSearch] = useState("");
 
